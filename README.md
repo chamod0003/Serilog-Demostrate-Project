@@ -7,7 +7,6 @@ StudentSerilog is an ASP.NET Core Web API project built with .NET 8 for managing
 - Entity Framework Core for database access
 - Serilog for structured logging
 - SEQ integration for log management and visualization
-- JWT authentication and ASP.NET Core Identity support
 - Swagger (OpenAPI) for API documentation
 - xUnit-based unit tests with EF Core In-Memory provider
 
