@@ -1,0 +1,6 @@
+@StudentSerilog_HostAddress = http://localhost:5089
+
+GET {{StudentSerilog_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
